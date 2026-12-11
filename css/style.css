@@ -16,3 +16,53 @@
 .table-wrap th { background: var(--surface, #f3f6fa); }
 .project-card ol, .project-card ul { padding-left: 1.35rem; }
 .project-card li { margin: 0.35rem 0; }
+/* Home hero with student information card */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(260px, 0.8fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.hero-info {
+  padding: 28px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.hero-info .eyebrow {
+  margin-bottom: 24px;
+}
+
+.hero-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-info div:last-child {
+  border-bottom: none;
+}
+
+.hero-info div span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.hero-info div strong {
+  color: var(--ink);
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
