@@ -191,19 +191,27 @@ END</code></pre>
       </div>
       <div class="project-grid">
         <article class="project-card">
-          <div class="project-top"><span class="project-type">PYTHON · CYBERSECURITY</span><span
-              class="project-index">06</span></div>
+          <div class="project-top">
+            <span class="project-type">PYTHON · CYBERSECURITY PROJECT</span>
+            <span class="project-index">06</span>
+          </div>
+
           <h3>Simple Password Strength Checker</h3>
-          <p class="artifact-meta">Introductory security activity · Python example</p>
-          <p><strong>What I did:</strong> I prepared an educational Python example that checks basic password
-            characteristics: minimum length, uppercase and lowercase letters, a digit, and a special character.</p>
-          <p><strong>Evidence:</strong> The code below is an example included on this portfolio page. It should not be
-            described as a submitted coursework artifact unless it matches the program I actually created.</p>
+          <p class="artifact-meta">Personal programming project · Python</p>
+
+          <p><strong>What I did:</strong> I created my own password strength checker using Python. The program checks
+            basic password characteristics, including minimum length, uppercase and lowercase letters, numbers, and
+            special characters. It gives feedback to help users identify which password requirements they have met.</p>
+
+          <p><strong>Evidence:</strong> This project is my own programming work. The Python source code and a screenshot
+            of the program running can be included here as evidence.</p>
+
           <details class="code-details">
-            <summary>View example Python code</summary>
+            <summary>View password checker code</summary>
             <pre><code>import re
 
 password = input("Enter a password to check: ")
+
 checks = {
     "At least 8 characters": len(password) &gt;= 8,
     "Contains an uppercase letter": bool(re.search(r"[A-Z]", password)),
@@ -220,12 +228,15 @@ if all(checks.values()):
 else:
     print("Try improving the password using the rules above.")</code></pre>
           </details>
+
           <div class="learning-note">
             <strong>What I learned</strong>
-            <p>I learned how conditions and pattern checks can be used to evaluate simple password requirements. These
-              checks are only a basic guide and do not measure whether a password is safe against every threat.</p>
+            <p>I learned how Python conditional statements, regular expressions, and Boolean values can work together to
+              check password requirements and provide useful feedback.</p>
           </div>
-          <p class="evidence-note">Safety note: Never enter a real or reused password into an unfamiliar checker.</p>
+
+          <p class="evidence-note">Privacy note: Password checking is performed locally in the program. Never use real
+            or reused passwords when demonstrating the project.</p>
         </article>
 
         <article class="project-card">
@@ -286,7 +297,8 @@ else:
             </table>
           </div>
           <p><strong>Subnet mask:</strong> <code>255.255.255.0</code> · <strong>Network:</strong>
-            <code>192.168.1.0/24</code></p>
+            <code>192.168.1.0/24</code>
+          </p>
           <h4>Basic security practices</h4>
           <ul>
             <li>Use unique, strong passwords for server accounts.</li>
