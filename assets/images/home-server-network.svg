@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">Basic home server network topology</title>
+  <desc id="desc">A router connects to a network switch, which connects to a home server, desktop computer, and printer. A laptop and smartphone connect wirelessly to the router.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f9fc}.node{fill:#fff;stroke:#243b53;stroke-width:2.5}.wire{fill:none;stroke:#52677d;stroke-width:4;stroke-linecap:round}.wireless{fill:none;stroke:#6b7f95;stroke-width:3;stroke-dasharray:9 8}.heading{font:700 25px Arial,sans-serif;fill:#172b4d}.label{font:700 19px Arial,sans-serif;fill:#172b4d}.sub{font:15px Arial,sans-serif;fill:#52677d}.tag{font:700 13px Arial,sans-serif;fill:#52677d;letter-spacing:1px}
+    </style>
+  </defs>
+  <rect class="bg" width="1000" height="620" rx="24"/>
+  <text x="500" y="48" text-anchor="middle" class="heading">HOME SERVER NETWORK TOPOLOGY</text>
+  <text x="500" y="76" text-anchor="middle" class="sub">Example private LAN · 192.168.1.0/24</text>
+  <!-- connections behind nodes -->
+  <path class="wire" d="M500 190 V245"/>
+  <path class="wire" d="M500 325 V365 H210 V410"/>
+  <path class="wire" d="M500 365 V410"/>
+  <path class="wire" d="M500 365 H790 V410"/>
+  <path class="wireless" d="M385 150 C300 105 245 125 180 180"/>
+  <path class="wireless" d="M615 150 C700 105 755 125 820 180"/>
+  <!-- wireless devices -->
+  <rect class="node" x="75" y="145" width="210" height="100" rx="16"/>
+  <text x="180" y="181" text-anchor="middle" class="label">Laptop</text>
+  <text x="180" y="208" text-anchor="middle" class="sub">Wi-Fi client</text>
+  <text x="180" y="229" text-anchor="middle" class="sub">192.168.1.12</text>
+  <rect class="node" x="715" y="145" width="210" height="100" rx="16"/>
+  <text x="820" y="181" text-anchor="middle" class="label">Smartphone</text>
+  <text x="820" y="208" text-anchor="middle" class="sub">Wi-Fi client</text>
+  <text x="820" y="229" text-anchor="middle" class="sub">192.168.1.13</text>
+  <!-- router -->
+  <rect class="node" x="385" y="110" width="230" height="80" rx="16"/>
+  <text x="500" y="144" text-anchor="middle" class="label">Home Router</text>
+  <text x="500" y="169" text-anchor="middle" class="sub">192.168.1.1 · Gateway</text>
+  <!-- switch -->
+  <rect class="node" x="385" y="245" width="230" height="80" rx="16"/>
+  <text x="500" y="279" text-anchor="middle" class="label">Network Switch</text>
+  <text x="500" y="304" text-anchor="middle" class="sub">Wired LAN connections</text>
+  <!-- endpoints -->
+  <rect class="node" x="95" y="410" width="230" height="115" rx="16"/>
+  <text x="210" y="450" text-anchor="middle" class="label">Home Server</text>
+  <text x="210" y="478" text-anchor="middle" class="sub">192.168.1.10</text>
+  <text x="210" y="501" text-anchor="middle" class="sub">Shared files / storage</text>
+  <rect class="node" x="385" y="410" width="230" height="115" rx="16"/>
+  <text x="500" y="450" text-anchor="middle" class="label">Desktop PC</text>
+  <text x="500" y="478" text-anchor="middle" class="sub">192.168.1.11</text>
+  <text x="500" y="501" text-anchor="middle" class="sub">LAN client</text>
+  <rect class="node" x="675" y="410" width="230" height="115" rx="16"/>
+  <text x="790" y="450" text-anchor="middle" class="label">Network Printer</text>
+  <text x="790" y="478" text-anchor="middle" class="sub">192.168.1.20</text>
+  <text x="790" y="501" text-anchor="middle" class="sub">Shared printer</text>
+  <text x="500" y="575" text-anchor="middle" class="tag">WIRED CONNECTIONS: SOLID LINE · WI-FI CONNECTIONS: DASHED LINE</text>
+</svg>
