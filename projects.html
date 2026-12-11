@@ -1,45 +1,207 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Course projects and computing activities by Niño B. Ailes."><title>Projects | Niño B. Ailes E-Portfolio</title><link rel="stylesheet" href="css/style.css"></head>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Course projects and computing activities by Niño B. Ailes.">
+  <title>Projects | Niño B. Ailes E-Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header"><a class="site-name" href="index.html">Niño B. Ailes<span class="site-mark">.</span></a><nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html" class="active" aria-current="page">Projects</a></li><li><a href="domains.html">Domains</a></li><li><a href="reflections.html">Reflections</a></li><li><a href="contact.html">Contact</a></li></ul></nav></header>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">Niño B. Ailes<span class="site-mark">.</span></a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main id="main-content" class="page-main">
-    <section class="page-intro"><p class="eyebrow">SELECTED COURSEWORK</p><h1>Learning by <span class="accent">doing.</span></h1><p class="lead">This page gathers the activities and projects I identified from my coursework. The original image files for some visual artifacts were not included with the uploaded starter pages, so I have described those items without displaying broken image links.</p></section>
-    <section id="computational-thinking" class="project-section"><div class="section-heading"><p class="eyebrow">01 / LOGIC & ALGORITHMS</p><h2>Computational thinking</h2><p>Activities that use step-by-step reasoning to represent and solve problems.</p></div><div class="project-grid">
-      <article class="project-card"><div class="project-top"><span class="project-type">FLOWCHART</span><span class="project-index">01</span></div><h3>Water Tariff Billing Flowchart</h3><p class="artifact-meta">Problem Set 1: Water Billing</p><p>This activity presents a water-billing task as a flowchart. It is an example of representing a problem through an ordered sequence of steps and decisions.</p><div class="learning-note"><strong>Learning focus</strong><p>Practicing how to organize a problem into a clear process that can be followed from beginning to end.</p></div><p class="evidence-note">Evidence note: The starter page referenced an image named <code>water-billing-flowchart.webp</code>, but that image was not included in the uploaded files.</p></article>
-      <article class="project-card"><div class="project-top"><span class="project-type">PSEUDOCODE</span><span class="project-index">02</span></div><h3>Academic Standing Checker Algorithm</h3><p class="artifact-meta">Problem Set 2: Academic Standing</p><p>This pseudocode checks a student's academic information and assigns a standing based on the listed conditions.</p><details class="code-details"><summary>View pseudocode</summary><pre><code>START
-INPUT student_name, gwa, credit_units, failing_count, has_violation
+    <section class="page-intro">
+      <p class="eyebrow">SELECTED COURSEWORK</p>
+      <h1>Learning by <span class="accent">doing.</span></h1>
+      <p class="lead">This page presents coursework and activities organized into computational thinking, systems and
+        programming, and networking and security. Each card describes the activity, its available evidence, and what I
+        learned.</p>
+    </section>
+
+    <section id="computational-thinking" class="project-section">
+      <div class="section-heading">
+        <p class="eyebrow">01 / LOGIC &amp; ALGORITHMS</p>
+        <h2>Computational thinking</h2>
+        <p>Activities that use step-by-step reasoning to represent and solve problems.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">FLOWCHART</span><span class="project-index">01</span>
+          </div>
+          <h3>Water Tariff Billing Flowchart</h3>
+          <p class="artifact-meta">Problem Set 1: Water Billing · Algorithm and flowchart</p>
+          <p><strong>What I did:</strong> I worked on representing a water-billing task as a sequence of steps and
+            decisions. The coursework identifies consumption, a senior citizen discount, and a surcharge as parts of the
+            billing process.</p>
+          <figure class="project-figure">
+            <img src="assets/images/water-billing-flowchart.webp" alt="Water tariff billing flowchart">
+            <figcaption>Water billing process flowchart.</figcaption>
+          </figure>
+          <p><strong>Evidence:</strong> My midterm coursework identifies the Water Billing System and describes its
+            billing purpose.</p>
+          <div class="learning-note">
+            <strong>What I learned</strong>
+            <p>I learned that a billing problem can be broken into smaller steps so that each calculation and decision
+              can be handled in an organized order.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">PSEUDOCODE &amp; FLOWCHART</span><span
+              class="project-index">02</span></div>
+          <h3>Academic Standing Checker Algorithm</h3>
+          <p class="artifact-meta">Problem Set 2: Academic Standing · Pseudocode, flowchart, and trace table</p>
+          <p><strong>What I did:</strong> I created pseudocode and a flowchart for checking a student's academic
+            standing. The algorithm considers GWA, failing subjects, and a disciplinary violation before assigning the
+            corresponding standing.</p>
+          <figure class="project-figure">
+            <img src="assets/images/academic-standing-flowchart.webp" alt="Academic standing checker flowchart">
+            <figcaption>Academic standing checker flowchart.</figcaption>
+          </figure>
+          <p><strong>Evidence:</strong> My midterm coursework includes pseudocode, a flowchart, and trace-table
+            scenarios for this activity.</p>
+          <details class="code-details">
+            <summary>View pseudocode</summary>
+            <pre><code>BEGIN
+INPUT student_name
+INPUT gwa
+INPUT credit_units
+INPUT failing_count
+INPUT has_violation
 
 IF gwa &gt; 3.00 OR failing_count &gt; 0 THEN
-  SET standing = "DISQUALIFIED / NON-GRADUATING"
+    SET standing = "DISQUALIFIED / NON-GRADUATING"
 ELSE
-  IF has_violation == TRUE THEN
-    SET standing = "REGULAR GRADUATION - NOT ELIGIBLE FOR LATIN HONORS"
-  ELSE IF gwa &gt;= 1.00 AND gwa &lt;= 1.20 THEN
-    SET standing = "SUMMA CUM LAUDE"
-  ELSE IF gwa &gt;= 1.21 AND gwa &lt;= 1.45 THEN
-    SET standing = "MAGNA CUM LAUDE"
-  ELSE IF gwa &gt;= 1.46 AND gwa &lt;= 1.75 THEN
-    SET standing = "CUM LAUDE"
-  ELSE IF gwa &gt;= 1.76 AND gwa &lt;= 2.00 THEN
-    SET standing = "ACADEMIC DISTINCTION"
-  ELSE
-    SET standing = "REGULAR GRADUATION"
-  ENDIF
+    IF has_violation == TRUE THEN
+        SET standing = "REGULAR GRADUATION - NOT ELIGIBLE FOR LATIN HONORS"
+    ELSE IF gwa &gt;= 1.00 AND gwa &lt;= 1.20 THEN
+        SET standing = "SUMMA CUM LAUDE"
+    ELSE IF gwa &gt;= 1.21 AND gwa &lt;= 1.45 THEN
+        SET standing = "MAGNA CUM LAUDE"
+    ELSE IF gwa &gt;= 1.46 AND gwa &lt;= 1.75 THEN
+        SET standing = "CUM LAUDE"
+    ELSE IF gwa &gt;= 1.76 AND gwa &lt;= 2.00 THEN
+        SET standing = "ACADEMIC DISTINCTION"
+    ELSE
+        SET standing = "REGULAR GRADUATION"
+    ENDIF
 ENDIF
 
 OUTPUT student_name
 OUTPUT standing
-END</code></pre></details><div class="learning-note"><strong>Learning focus</strong><p>Using conditional statements to evaluate different cases and produce an appropriate result.</p></div></article>
-      <article class="project-card"><div class="project-top"><span class="project-type">FLOWCHART</span><span class="project-index">03</span></div><h3>Flood Alert Flowchart</h3><p class="artifact-meta">Problem Set 3: Flood Alert</p><p>This activity represents a flood-alert task using a flowchart. It connects logical steps and decisions with a community-relevant situation.</p><div class="learning-note"><strong>Learning focus</strong><p>Practicing how to express a real-world problem as a sequence of logical steps.</p></div><p class="evidence-note">Evidence note: The starter page referenced an image named <code>flood-alert-flowchart.webp</code>, but that image was not included in the uploaded files.</p></article>
-    </div></section>
-    <section id="systems-cli" class="project-section"><div class="section-heading"><p class="eyebrow">02 / COMPUTING FOUNDATIONS</p><h2>Systems and programming</h2></div><div class="project-grid">
-      <article class="project-card"><div class="project-top"><span class="project-type">COMPARISON MATRIX</span><span class="project-index">04</span></div><h3>Computer Generations Matrix</h3><p class="artifact-meta">Learning Task 1: Computer Generations</p><p>A matrix comparing the generations of computers. This activity organizes information in a structured format to make similarities and differences easier to review.</p><div class="learning-note"><strong>Learning focus</strong><p>Organizing computing history and comparing information in a clear table format.</p></div><p class="evidence-note">Evidence note: The starter page referenced an image named <code>computer-generations-matrix.webp</code>, but that image was not included in the uploaded files.</p></article>
-      <article class="project-card"><div class="project-top"><span class="project-type">PYTHON ACTIVITY</span><span class="project-index">05</span></div><h3>Python Tricycle Daily Trips and Earnings Log</h3><p class="artifact-meta">Programming activity · Python</p><p>This is the Python programming activity I identified in my coursework. Its title describes a daily trips and earnings log for a tricycle.</p><div class="learning-note"><strong>Learning focus</strong><p>Connecting programming practice with a familiar, everyday record-keeping task.</p></div><p class="evidence-note">The original program file or source code was not part of the uploaded starter files, so it is not reproduced here.</p></article>
-    </div></section>
-    <section id="networking-security" class="project-section"><div class="section-heading"><p class="eyebrow">03 / NETWORKING & DIGITAL SAFETY</p><h2>Networking and security</h2><p>Introductory activities about local networks, home server design, and basic cybersecurity concepts.</p></div><div class="project-grid">
-      <article class="project-card"><div class="project-top"><span class="project-type">PYTHON · CYBERSECURITY</span><span class="project-index">06</span></div><h3>Simple Password Strength Checker</h3><p class="artifact-meta">Introductory security activity · Python</p><p>This sample checks whether a password meets several basic composition rules: minimum length, uppercase and lowercase letters, a digit, and a special character. It is an educational exercise, not a full password-security assessment.</p><details class="code-details"><summary>View example Python code</summary><pre><code>import re
+END</code></pre>
+          </details>
+          <div class="learning-note">
+            <strong>What I learned</strong>
+            <p>I learned how conditional statements allow an algorithm to check different requirements and select an
+              appropriate result for each situation.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">FLOWCHART</span><span class="project-index">03</span>
+          </div>
+          <h3>Flood Alert Flowchart</h3>
+          <p class="artifact-meta">Problem Set 3: Flood Alert · Algorithm and flowchart</p>
+          <p><strong>What I did:</strong> I worked on representing a flood-alert situation through a sequence of logical
+            steps and decisions.</p>
+          <figure class="project-figure">
+            <img src="assets/images/flood-alert-flowchart.webp" alt="Flood alert flowchart">
+            <figcaption>Flood alert process flowchart.</figcaption>
+          </figure>
+          <p><strong>Evidence:</strong> My midterm coursework includes the flood-alert algorithm, flowchart, and
+            trace-table work.</p>
+          <div class="learning-note">
+            <strong>What I learned</strong>
+            <p>I learned how computational thinking can be applied to a community-related situation by organizing
+              information and decisions into a clear process.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="systems-cli" class="project-section">
+      <div class="section-heading">
+        <p class="eyebrow">02 / COMPUTING FOUNDATIONS</p>
+        <h2>Systems and programming</h2>
+        <p>Coursework about computer systems and introductory programming.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">COMPARISON MATRIX</span><span
+              class="project-index">04</span></div>
+          <h3>Computer Generations and Computing Disciplines Matrix</h3>
+          <p class="artifact-meta">Learning Task 1 · Computer generations and computing disciplines</p>
+          <p><strong>What I did:</strong> I reviewed information about the development of computers and completed a
+            computing-discipline matrix involving Computer Engineering, Computer Science, Software Engineering,
+            Information Technology, and Information Systems.</p>
+          <figure class="project-figure">
+            <img src="assets/images/computer-generations-matrix.webp" alt="Computer generations comparison matrix">
+            <figcaption>Computer generations comparison matrix.</figcaption>
+          </figure>
+          <p><strong>Evidence:</strong> My midterm coursework includes the computing-discipline matrix, scenario
+            matching, and a short career analysis.</p>
+          <div class="learning-note">
+            <strong>What I learned</strong>
+            <p>I learned that computing has several related disciplines, but each has a different emphasis, such as
+              hardware, programming theory, software development, infrastructure, or organizational systems.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">PYTHON ACTIVITY</span><span
+              class="project-index">05</span></div>
+          <h3>Python Tricycle Daily Trips and Earnings Log</h3>
+          <p class="artifact-meta">Programming activity · Python</p>
+          <p><strong>What I did:</strong> This is the Python programming activity I identified in my coursework. Its
+            title describes a daily trips and earnings log for a tricycle.</p>
+          <p><strong>Evidence:</strong> The original Python source file or a screenshot of its output is not included in
+            the materials currently available for this page.</p>
+          <div class="learning-note">
+            <strong>What I learned</strong>
+            <p>This activity connects programming practice with a familiar record-keeping task. I should add evidence
+              from my actual program when it is available.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="networking-security" class="project-section">
+      <div class="section-heading">
+        <p class="eyebrow">03 / NETWORKING &amp; DIGITAL SAFETY</p>
+        <h2>Networking and security</h2>
+        <p>Introductory activities about network design and basic cybersecurity concepts.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">PYTHON · CYBERSECURITY</span><span
+              class="project-index">06</span></div>
+          <h3>Simple Password Strength Checker</h3>
+          <p class="artifact-meta">Introductory security activity · Python example</p>
+          <p><strong>What I did:</strong> I prepared an educational Python example that checks basic password
+            characteristics: minimum length, uppercase and lowercase letters, a digit, and a special character.</p>
+          <p><strong>Evidence:</strong> The code below is an example included on this portfolio page. It should not be
+            described as a submitted coursework artifact unless it matches the program I actually created.</p>
+          <details class="code-details">
+            <summary>View example Python code</summary>
+            <pre><code>import re
 
 password = input("Enter a password to check: ")
 checks = {
@@ -56,8 +218,98 @@ for rule, passed in checks.items():
 if all(checks.values()):
     print("Basic checks passed. Use a unique password and enable MFA.")
 else:
-    print("Try improving the password using the rules above.")</code></pre></details><div class="learning-note"><strong>Learning focus</strong><p>Using Python conditions and regular expressions to check for basic password characteristics.</p></div><p class="evidence-note">Safety note: Do not enter a real or reused password into an unfamiliar checker. This example runs locally when used as a Python script and does not store or transmit the entered value.</p></article>
-      <article class="project-card"><div class="project-top"><span class="project-type">NETWORK DESIGN SIMULATION</span><span class="project-index">07</span></div><h3>Home Server Setup and Network Design</h3><p class="artifact-meta">Introductory networking activity · Local Area Network (LAN)</p><p>This project presents a sample home network in which a central home server provides shared file storage to devices connected through a router and network switch. It is a network design simulation, not a claim that a physical server was installed.</p><figure class="network-figure"><img src="assets/images/home-server-network.svg" alt="Network diagram showing a router connected to a switch, home server, desktop PC, and printer, with a laptop and smartphone connected by Wi-Fi"><figcaption>Figure 1. Example home server network topology.</figcaption></figure><h4>Network configuration</h4><div class="table-wrap"><table><thead><tr><th scope="col">Device</th><th scope="col">Example IP address</th><th scope="col">Connection / role</th></tr></thead><tbody><tr><td>Router</td><td><code>192.168.1.1</code></td><td>Default gateway</td></tr><tr><td>Home server</td><td><code>192.168.1.10</code></td><td>Wired · shared storage</td></tr><tr><td>Desktop PC</td><td><code>192.168.1.11</code></td><td>Wired · client</td></tr><tr><td>Laptop</td><td><code>192.168.1.12</code></td><td>Wi-Fi · client</td></tr><tr><td>Smartphone</td><td><code>192.168.1.13</code></td><td>Wi-Fi · client</td></tr><tr><td>Network printer</td><td><code>192.168.1.20</code></td><td>Wired · shared printer</td></tr></tbody></table></div><p><strong>Subnet mask:</strong> <code>255.255.255.0</code> · <strong>Network:</strong> <code>192.168.1.0/24</code></p><h4>How it works</h4><ol><li>The router connects the devices and acts as the default gateway.</li><li>The network switch provides wired connections for the server, desktop, and printer.</li><li>The laptop and smartphone join the same local network over Wi-Fi.</li><li>The server is configured with a stable local IP address and a shared folder.</li><li>Authorized users access the shared folder from connected devices using the configured file-sharing service.</li></ol><h4>Basic security practices</h4><ul><li>Use unique, strong passwords for server accounts.</li><li>Allow file access only to authorized users.</li><li>Enable the server firewall and keep its software updated.</li><li>Back up important files regularly.</li><li>Do not expose file-sharing services directly to the public internet.</li></ul><div class="learning-note"><strong>Learning focus</strong><p>Understanding how a router, switch, server, client devices, IP addresses, and basic security controls work together in a small LAN.</p></div><p class="evidence-note">Project status: This is a proposed network design using example private IP addresses. It has not been physically installed or connectivity-tested.</p></article>
-    </div></section>
-  </main><footer><p>© 2026 Niño B. Ailes · CCCS 101 Final Project</p><a href="contact.html">Contact</a></footer>
-</body></html>
+    print("Try improving the password using the rules above.")</code></pre>
+          </details>
+          <div class="learning-note">
+            <strong>What I learned</strong>
+            <p>I learned how conditions and pattern checks can be used to evaluate simple password requirements. These
+              checks are only a basic guide and do not measure whether a password is safe against every threat.</p>
+          </div>
+          <p class="evidence-note">Safety note: Never enter a real or reused password into an unfamiliar checker.</p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">NETWORK DESIGN SIMULATION</span><span
+              class="project-index">07</span></div>
+          <h3>Home Server Setup and Network Design</h3>
+          <p class="artifact-meta">Introductory networking activity · Local Area Network (LAN)</p>
+          <p><strong>What I did:</strong> I prepared a proposed home network design showing a router, a network switch,
+            a home server, a desktop computer, a laptop, a smartphone, and a network printer. The design uses example
+            private IP addresses to show how devices could be arranged on one local network.</p>
+          <figure class="network-figure">
+            <img src="assets/images/home-server-network.svg"
+              alt="Proposed home network diagram showing a router, switch, server, desktop, laptop, smartphone, and printer">
+            <figcaption>Figure 1. Proposed home server network topology.</figcaption>
+          </figure>
+          <h4>Example network configuration</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Device</th>
+                  <th scope="col">Example IP address</th>
+                  <th scope="col">Connection / role</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Router</td>
+                  <td><code>192.168.1.1</code></td>
+                  <td>Default gateway</td>
+                </tr>
+                <tr>
+                  <td>Home server</td>
+                  <td><code>192.168.1.10</code></td>
+                  <td>Wired · shared storage</td>
+                </tr>
+                <tr>
+                  <td>Desktop PC</td>
+                  <td><code>192.168.1.11</code></td>
+                  <td>Wired · client</td>
+                </tr>
+                <tr>
+                  <td>Laptop</td>
+                  <td><code>192.168.1.12</code></td>
+                  <td>Wi-Fi · client</td>
+                </tr>
+                <tr>
+                  <td>Smartphone</td>
+                  <td><code>192.168.1.13</code></td>
+                  <td>Wi-Fi · client</td>
+                </tr>
+                <tr>
+                  <td>Network printer</td>
+                  <td><code>192.168.1.20</code></td>
+                  <td>Wired · shared printer</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Subnet mask:</strong> <code>255.255.255.0</code> · <strong>Network:</strong>
+            <code>192.168.1.0/24</code></p>
+          <h4>Basic security practices</h4>
+          <ul>
+            <li>Use unique, strong passwords for server accounts.</li>
+            <li>Allow file access only to authorized users.</li>
+            <li>Enable a firewall and keep software updated.</li>
+            <li>Back up important files regularly.</li>
+          </ul>
+          <div class="learning-note">
+            <strong>What I learned</strong>
+            <p>I learned how a router, switch, server, client devices, IP addresses, and basic security practices can
+              fit together in a small local area network.</p>
+          </div>
+          <p class="evidence-note">Project status: This is a network design simulation using example private IP
+            addresses. It has not been physically installed or connectivity-tested.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Niño B. Ailes · CCCS 101 Final Project</p>
+    <a href="contact.html">Contact</a>
+  </footer>
+</body>
+
+</html>
