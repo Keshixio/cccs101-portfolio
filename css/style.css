@@ -671,3 +671,70 @@ footer a { text-decoration: none; font-weight: 700; }
     grid-template-columns: 1fr;
   }
 }
+
+.contact-form-section {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--border-color, #dce5dc);
+  border-radius: 16px;
+}
+
+.contact-form-section h2 {
+  margin-bottom: 0.5rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  max-width: 700px;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font: inherit;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid #b9c9b9;
+  border-radius: 8px;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 3px solid #a8d5ae;
+  border-color: #287a3d;
+}
+
+.contact-form button {
+  justify-self: start;
+  cursor: pointer;
+}
+/* About page profile photo */
+.profile-photo {
+  display: block;
+  width: 240px;
+  height: 260px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 18px;
+  border: 3px solid #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  margin-bottom: 24px;
+}
