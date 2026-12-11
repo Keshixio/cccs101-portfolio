@@ -635,3 +635,39 @@ footer a { text-decoration: none; font-weight: 700; }
     transition: none !important;
   }
 }
+
+/* Fix project card and evidence image sizing */
+.project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.project-card {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.project-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.network-figure {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.network-figure img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
