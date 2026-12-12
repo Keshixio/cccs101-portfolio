@@ -1,2 +1,21 @@
+# Operating system files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Visual Studio Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment and secret files
+.env
+.env.*
+!.env.example

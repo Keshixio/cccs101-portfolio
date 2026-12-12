@@ -1,0 +1,8 @@
+pwd
+dir
+mkdir cli-practice
+cd cli-practice
+cd ..
+git status
+CLI Practice
+I used PowerShell commands to navigate folders, view files, create a directory, and check Git status.
