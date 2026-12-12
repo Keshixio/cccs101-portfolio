@@ -738,3 +738,8 @@ footer a { text-decoration: none; font-weight: 700; }
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
   margin-bottom: 24px;
 }
+/* Visible keyboard focus for accessibility */
+:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 4px;
+}
