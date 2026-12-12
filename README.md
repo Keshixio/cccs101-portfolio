@@ -16,6 +16,8 @@ Welcome to my CCCS 101 E-Portfolio! This website showcases my background as a fi
 - **GitHub Profile:** [Keshixio](https://github.com/Keshixio)
 - **GitHub Repository:** [cccs101-portfolio](https://github.com/Keshixio/cccs101-portfolio)
 - **Live Website:** [CCCS 101 E-Portfolio](https://keshixio.github.io/cccs101-portfolio/)
+##
+**YouTube Presentation:** [Youtube](https://youtu.be/NwB6-9ctZsI)
 
 ## Website Pages
 
